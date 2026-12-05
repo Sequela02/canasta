@@ -16,7 +16,6 @@
     "./skills/workflow/code-review-findings",
     "./skills/workflow/documentation-hygiene",
     "./skills/workflow/domain-modeling",
-    "./skills/workflow/formal-verification",
     "./skills/workflow/implementation-planning",
     "./skills/workflow/problem-clarification",
     "./skills/workflow/refactor",
