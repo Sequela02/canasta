@@ -12,9 +12,9 @@ Agents kept making the same mistakes on me:
   makes it tell exploring, deciding and building apart.
 - **The agent trusts a brief without checking it.** `implementation-planning`
   makes it look at the real repo first.
-- **It says "done" and the thing still doesn't work.** `tdd`,
-  `formal-verification` and `benchmark-readiness-review` ask for real checks,
-  and for what each check can't prove.
+- **It says "done" and the thing still doesn't work.** `tdd` and
+  `benchmark-readiness-review` ask for real checks, and for what each check
+  can't prove.
 - **A small change turns into a framework.** `architecture-review` and
   `refactor` keep the change small.
 - **Architecture rules written in prose drift.** `domain-modeling` turns
@@ -136,7 +136,6 @@ In the order a task usually meets them.
 
 - [code-review-findings](skills/workflow/code-review-findings/SKILL.md): real defects, with evidence and gaps.
 - [security-scope-review](skills/workflow/security-scope-review/SKILL.md): follow authority and untrusted data to where it matters.
-- [formal-verification](skills/workflow/formal-verification/SKILL.md): prove contracts without mistaking the proof for the intent.
 - [benchmark-readiness-review](skills/workflow/benchmark-readiness-review/SKILL.md): whether a benchmark claim holds up.
 
 **Write**
@@ -178,6 +177,7 @@ I install them from their sources, unmodified unless noted:
 - [shadcn/ui's skills](https://github.com/shadcn-ui/ui): shadcn components and the Radix to Base UI migration.
 - [Anthropic's skills](https://github.com/anthropics/skills): `frontend-design` and `mcp-builder`.
 - [Matt Pocock's skills](https://github.com/mattpocock/skills): `writing-for-agents` and `retro`.
+- [Tesota](https://github.com/sequelcore/tesota)'s plugin: `formal-verification`, for writing the contracts and models Tesota proves and checks.
 - poteto's pstack, from [cursor/plugins](https://github.com/cursor/plugins): `unslop`.
 
 ## Changing this pack

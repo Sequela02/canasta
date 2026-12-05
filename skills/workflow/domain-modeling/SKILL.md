@@ -87,7 +87,7 @@ unhandled command, event or state.
 For each invariant of a decider, write a property test: generate command
 sequences, fold them through `decide` and `evolve`, assert the invariant on
 every state (jqwik, fast-check, Hypothesis). Where the risk justifies a proof,
-such as money, use `formal-verification`.
+such as money, prove it; Tesota's `formal-verification` skill covers how.
 
 A new context starts as a skeleton: glossary entries, the closed types, the
 `decide` and `evolve` signatures and these tests, failing. Implementation
