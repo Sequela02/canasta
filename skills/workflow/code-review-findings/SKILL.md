@@ -19,7 +19,10 @@ improves the code, even when you would have written it differently.
 
 1. Read the task, the issue or spec, and the nearby code before judging the
    diff. Fix the comparison point (a commit, branch or merge-base) and include
-   uncommitted changes when they are in scope.
+   uncommitted changes when they are in scope. For an independent review,
+   check the original requirements and artifacts yourself. Treat the author's
+   report as a lead. If the revision changes, recheck affected findings and
+   interactions before carrying a verdict forward.
 2. Map what changed and what it can reach. Review every human-written line in
    scope, or say which you skipped.
 3. Look at the change through these dimensions:
@@ -95,7 +98,8 @@ defect:
   reading the code is unverified, also when you ran nothing.
 
 Report only admitted findings; leave other observations out. Skip a lens that
-found nothing. End with one or two lines: the surface reviewed, what you
-couldn't review or run, and the residual risk. With no findings, write
+found nothing. End with the revision or working diff reviewed, checks you ran,
+what you couldn't verify and the residual risk. A review grants no authority
+to merge, publish or close a commitment. With no findings, write
 `No findings.` and those lines. Cut every word that does no work, and keep
 numbers, conditions, identifiers and negations exact.

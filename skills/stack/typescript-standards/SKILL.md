@@ -1,6 +1,6 @@
 ---
 name: typescript-standards
-description: "TypeScript types that rule out illegal states, narrowing without casts, parsing input at the boundary, imports, modules and tsconfig. Use when reading or editing .ts or .tsx files or a tsconfig."
+description: "Choose a TypeScript type or interface, narrow without casts, parse boundary input and rule out illegal states. Use for module imports and exports, .ts and .tsx files and tsconfig."
 paths: ["**/*.ts", "**/*.tsx", "**/tsconfig*.json"]
 license: Complete terms in LICENSE.txt
 metadata:

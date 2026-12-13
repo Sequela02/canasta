@@ -1,6 +1,6 @@
 ---
 name: problem-clarification
-description: "Pin down what a request actually means when you're not sure, or grill me on an idea or proposal before building it: find the open decisions, ask about them in rounds with a recommendation each, and stop when the answers no longer change the work. Skip a clear, small request."
+description: "Pin down what an unclear request means, grill me on an idea or stress-test a proposal before building. Find holes in assumptions, investigate first, then ask only about decisions that change the work. Recommend an answer for each. Skip clear, small requests."
 tags:
   - engineering
   - requirements
