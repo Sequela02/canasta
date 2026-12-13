@@ -1,6 +1,6 @@
 ---
 name: tdd
-description: "Fix a bug or add behavior test-first: write a failing test for the bug, watch it fail, then fix it. Also for choosing trustworthy test oracles and diagnosing flaky, slow or weak tests. Not for restructuring that keeps behavior (refactor)."
+description: "Implement behavior test-first or fix a bug with a failing test. Diagnose why a test is flaky, slow or weak and choose a trustworthy test oracle. Use refactor for changes that preserve behavior."
 metadata:
   source: "test-driven-development by Jesse Vincent, obra/superpowers 22f0b46; diagnosing-bugs by Matt Pocock, mattpocock/skills 5beb35b"
   changes: "The core rule and the worked red/green example come from superpowers; the reference on diagnosing hard bugs comes from mattpocock/skills (see NOTICE); independent oracles, characterization versus specification oracles, agent failure modes, flaky-test handling and the limit on what the loop proves are this pack's own"

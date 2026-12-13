@@ -1,6 +1,6 @@
 ---
 name: upstream-contribution
-description: "Prepare an issue, commit or pull request for a project you don't maintain, following its contribution and AI policy, its conventions and its CI. Use before writing anything to submit to another project's repository."
+description: "Prepare a bug report, issue, commit or pull request to submit to an open-source dependency or another repository you do not maintain. Check its contribution and AI policies, conventions and CI before drafting a submission."
 ---
 
 # Upstream contribution

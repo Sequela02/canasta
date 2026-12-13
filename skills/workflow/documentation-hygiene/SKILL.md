@@ -1,6 +1,6 @@
 ---
 name: documentation-hygiene
-description: Decide where a document belongs, whether it should exist, and what to merge, move or retire. Use before creating a durable doc or ADR, when moving or generating docs (including a library, SDK or CLI docs set and files for agents), when a docs folder has stale, duplicated or misplaced pages, and when copies of settings, editor config or agent instructions drift from their source. Not for closing a task (task-closeout) or for the prose itself (technical-writing).
+description: "Decide where a document belongs, whether it should exist, and what to merge, move or retire. Use before creating a durable doc or ADR, when moving or generating docs (including a library, SDK or CLI docs set and files for agents), when a docs folder has stale, duplicated or misplaced pages, and when synced copies of configuration files, editor settings or agent instructions drift from their canonical source. Not for closing a task (task-closeout) or for the prose itself (technical-writing)."
 tags:
   - documentation
   - maintenance

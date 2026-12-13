@@ -1,6 +1,6 @@
 ---
 name: postgres
-description: "Design PostgreSQL schemas, write safe migrations, and speed up slow queries, locks and races. Use when editing SQL or migrations, adding an index or constraint, reading EXPLAIN output, or planning a backup, restore or major upgrade."
+description: "Design PostgreSQL schemas, write safe migrations and diagnose locks and races. Read a query plan with EXPLAIN, speed up slow SQL, add indexes or constraints, and plan backups, restores or major upgrades."
 paths: ["**/*.sql", "**/db/migration/**"]
 ---
 
