@@ -1,0 +1,26 @@
+{
+  "skill_name": "canasta-help",
+  "trigger": {
+    "positive": [
+      {
+        "prompt": "Which skill should I use for this problem?"
+      },
+      {
+        "prompt": "I have this problem, help me pick the skills and the order to use them"
+      },
+      {
+        "prompt": "Not sure where to start, what skills fit here and in what order?"
+      }
+    ],
+    "negative": [
+      {
+        "prompt": "Grill me on this idea before we build it",
+        "owner": "problem-clarification"
+      },
+      {
+        "prompt": "Break this feature into steps with checks",
+        "owner": "implementation-planning"
+      }
+    ]
+  }
+}

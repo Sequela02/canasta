@@ -154,6 +154,7 @@ In the order a task usually meets them.
 **Set up**
 
 - [setup-canasta](skills/workflow/setup-canasta/SKILL.md): find your agents, install, and tell you what you need to do.
+- [canasta-help](skills/workflow/canasta-help/SKILL.md): describe a problem, get which skills to use and in what order, from canasta and the others you have installed. It runs only when you call it.
 
 ### Stack (optional)
 
@@ -177,6 +178,7 @@ I install them from their sources, unmodified unless noted:
 - [shadcn/ui's skills](https://github.com/shadcn-ui/ui): shadcn components and the Radix to Base UI migration.
 - [Anthropic's skills](https://github.com/anthropics/skills): `frontend-design` and `mcp-builder`.
 - [Matt Pocock's skills](https://github.com/mattpocock/skills): `writing-for-agents` and `retro`.
+- [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/main/pstack): `reframe`, to learn the expert words for what I'm building, and `sharpen`, to make a request deeper rather than bigger. Both run only when called.
 - [Tesota](https://github.com/sequelcore/tesota)'s plugin: `formal-verification`, for writing the contracts and models Tesota proves and checks.
 - poteto's pstack, from [cursor/plugins](https://github.com/cursor/plugins): `unslop`.
 
