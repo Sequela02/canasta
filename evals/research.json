@@ -10,6 +10,21 @@
       },
       {
         "prompt": "What's the current evidence on this question? Check the sources"
+      },
+      {
+        "prompt": "Who else is building something like this demo? Look for similar techniques and people who tried them"
+      },
+      {
+        "prompt": "Trace this screenshot to the original post on X and see what the replies say"
+      },
+      {
+        "prompt": "Show me posts about mesh cleanup on Twitter with at least 100 likes"
+      },
+      {
+        "prompt": "Explore the X community around procedural animation"
+      },
+      {
+        "prompt": "Is this library still maintained?"
       }
     ],
     "negative": [
@@ -20,6 +35,10 @@
       {
         "prompt": "Clarify what this vague request means",
         "owner": "problem-clarification"
+      },
+      {
+        "prompt": "Review this benchmark from a popular post before I publish the numbers",
+        "owner": "benchmark-readiness-review"
       }
     ]
   }

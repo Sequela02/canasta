@@ -1,6 +1,6 @@
 ---
 name: research
-description: Find sources and cite them, to learn whether a library is still maintained, how other projects solved a problem, the current evidence on a claim, or the changes in a release. Reads what it cites and flags anything unverified.
+description: Find and cite sources on whether a library is still maintained, how other projects solved a problem, the evidence for a claim or changes in a release. Explore a community on X (Twitter), trace a screenshot or demo to the original post, and find practitioners trying similar techniques or alternatives. Reads what it cites and flags anything unverified.
 license: Complete terms in NOTICE
 metadata:
   source: "source-driven-development by Addy Osmani, addyosmani/agent-skills e997ac5"
@@ -25,6 +25,9 @@ cheap. The work is knowing which claims rest on a source you actually read.
   same criteria, or the budget spent with the gap named.
 
 Today's date anchors "latest" and "current". Your memory doesn't.
+
+When tracing a public demo, finding practitioners or searching posts on X,
+read [Community research](references/community-research.md) before searching.
 
 ## 2. Search for the claim, not the topic
 

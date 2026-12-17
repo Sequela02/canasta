@@ -115,7 +115,7 @@ In the order a task usually meets them.
 **Understand**
 
 - [problem-clarification](skills/workflow/problem-clarification/SKILL.md): questions, decisions and building, kept apart.
-- [research](skills/workflow/research/SKILL.md): research that answers a question and knows when to stop.
+- [research](skills/workflow/research/SKILL.md): answer a question with sources, including [how to trace demos and find practitioners on X](skills/workflow/research/references/community-research.md).
 
 **Design**
 
