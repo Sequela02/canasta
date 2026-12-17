@@ -1,9 +1,10 @@
 ---
 name: system-design
 description: "Design a system or a cross-component change before building it: requirements with numbers, components and data ownership, consistency, failure, capacity and deployment, recorded as a design doc and an ADR. Use only when the user asks for a system design or names this skill, never on your own initiative."
+disable-model-invocation: true
 metadata:
   source: "documentation-and-adrs by Addy Osmani, addyosmani/agent-skills e997ac5"
-  changes: "Takes the rule to match an existing ADR convention and to supersede, never delete, an old ADR; adds requirements with numbers, capacity arithmetic, an independent challenge and a completeness checklist"
+  changes: "Takes the rule to match an existing ADR convention and to supersede, never delete, an old ADR; adds requirements with numbers, capacity arithmetic, an independent challenge, a completeness checklist and manual-only invocation"
 ---
 
 # System design
