@@ -76,6 +76,17 @@ organization behind it.
   (`gh api repos/<owner>/<action>/releases/latest`) and a supported LTS
   runtime (`https://nodejs.org/dist/index.json`, field `lts`); new projects
   start on the Active LTS. Review behavior changes on a major upgrade.
+- Lock actions to commits with GitHub's workflow lockfile: run
+  `gh actions-lock` (extension `github/gh-actions-lock`) after any change to
+  `uses:` and commit `.github/workflows/actions.lock`. Workflows keep readable
+  version tags; a run whose action no longer matches its locked commit fails.
+  An action on a branch, such as `@stable`, moves only with
+  `gh actions-lock --relock`. A reusable workflow from another repository
+  still takes a full commit SHA.
+- Let a bot propose action updates: Dependabot's `github-actions` ecosystem,
+  or Renovate. Both regenerate the lockfile in the same pull request, and
+  Dependabot waits three days after a release by default. Merge or close its
+  pull requests; ones left open are how a repository falls majors behind.
 - Give `GITHUB_TOKEN` only what a job needs: a top-level `permissions:` block,
   widened per job.
 - Keep caching explicit; turn an action's automatic cache off when the
