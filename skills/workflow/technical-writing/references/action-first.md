@@ -28,6 +28,5 @@ Rules:
    proceed. Do not invent a next action, urgency, certainty, or completion, and
    do not add generic closing pleasantries or calls to action.
 
-Do not invent time estimates. Do not force short answers when the user asks for
-an explanation, comparison, walkthrough, or complete analysis.
+Do not invent time estimates.
 Safety, accuracy, and the user's requested format take precedence over brevity.
