@@ -1,0 +1,30 @@
+{
+  "skill_name": "repository-hygiene",
+  "trigger": {
+    "positive": [
+      {
+        "prompt": "Set up a new repo for this service with gitattributes, gitignore and CI"
+      },
+      {
+        "prompt": "We're making this repository public, check nothing private is in it"
+      },
+      {
+        "prompt": "Should this database dump and the .env file be committed?"
+      }
+    ],
+    "negative": [
+      {
+        "prompt": "Git shows every file changed but the diff is empty",
+        "owner": "line-ending-drift"
+      },
+      {
+        "prompt": "Open a pull request for this branch",
+        "owner": "writing-pr"
+      },
+      {
+        "prompt": "Send a fix to this open-source project we don't maintain",
+        "owner": "upstream-contribution"
+      }
+    ]
+  }
+}

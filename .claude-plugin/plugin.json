@@ -21,6 +21,7 @@
     "./skills/workflow/problem-clarification",
     "./skills/workflow/refactor",
     "./skills/workflow/line-ending-drift",
+    "./skills/workflow/repository-hygiene",
     "./skills/workflow/research",
     "./skills/workflow/security-scope-review",
     "./skills/workflow/setup-canasta",
