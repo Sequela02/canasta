@@ -4,7 +4,7 @@ description: "Write, edit or rewrite prose so the reader understands it on the f
 license: Complete terms in LICENSE.txt
 metadata:
   source: "pstack technical-writing by Lauren Tan, cursor/plugins 2f87c85"
-  changes: "Model invocation allowed; condensed to the upstream's terse rule form; added Keep what is true, Text someone signs and Scope; dropped the tab-indent repo rule and the dependency on unslop; action-first reference from canasta's former clear-writing"
+  changes: "Model invocation allowed; condensed to the upstream's terse rule form; added Keep what is true, Text someone signs and Scope; dropped the tab-indent repo rule and the dependency on unslop"
 ---
 
 # Technical writing
@@ -95,8 +95,6 @@ write it.
   Issues are in `writing-issues`.
 - A request that is still unclear goes to `problem-clarification` first.
 - Docs for a library, SDK or CLI: read [developer-docs.md](references/developer-docs.md).
-  For short replies or work that must show its state across turns, read
-  [action-first.md](references/action-first.md).
 - Make every count or tree you write true at the commit that lands it, and include
   the command that regenerates it.
 
