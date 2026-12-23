@@ -34,13 +34,9 @@ to clean up the whole repository.
 3. **Sort what you hold.** A plan, report, transcript or scratch note an agent
    produced is not permanent for that reason. Keep working notes in private
    project state or a temp folder, outside tracked docs.
-4. **Check the audience.** Access to a repository is access to its system, not
-   to the organization behind it. The repository holds what someone with only
-   that access needs to understand, run, change and contribute to the system.
-   Other projects and clients, strategy, finances, internal infrastructure
-   (hosts, accounts, secret-store names, an operator's machine and paths), real
-   personal data and session history go to the organization's private store. A
-   folder called `internal`, a dot directory or an ignore rule is not privacy.
+4. **Check the audience.** `repository-hygiene` lists what a repository holds
+   and leaves out; the rest goes to the organization's private store. A folder
+   called `internal`, a dot directory or an ignore rule is not privacy.
    When a private record backs a decision, keep a self-contained summary in the
    repository with no link or id to the record: a reference can expose what it
    names.
@@ -63,8 +59,17 @@ to clean up the whole repository.
   user names: neutralize them before committing.
 - **Decisions.** Record one only when it is hard to reverse, surprising without
   context and a real trade-off; a paragraph is enough. Follow the project's
-  existing ADR location, numbering and headings before inventing any. Mark a
-  replaced decision "superseded by" the new one; keep the old text.
+  existing ADR location, numbering and headings before inventing any.
+  - One decision per page: the context, the choice, what it costs and what
+    would reopen it. Progress, plans and estimates go to the tracker or
+    roadmap; long evidence goes to a research page the decision links.
+  - Once accepted, fix errors in it but don't change the choice. A new choice
+    is a new page, and the old one stays, marked "superseded by" it.
+  - When AI models helped, say what was checked at its source, what stayed
+    disputed and which person decided. Models agreeing is not evidence, and
+    their transcripts stay out of the repository.
+- **Experiments.** Keep each record in the repository of the project it tests,
+  failures included; `experiment-design` says what it holds.
 - **Finished plans** stay only while their evidence or obligations matter.
   Promote the conclusion to the owner page, then retire the plan. An archive
   folder is not a place to hide clutter.

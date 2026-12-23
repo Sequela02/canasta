@@ -1,0 +1,33 @@
+{
+  "skill_name": "experiment-design",
+  "trigger": {
+    "positive": [
+      {
+        "prompt": "Let's try the new parser and find out whether it works better than the old one"
+      },
+      {
+        "prompt": "Run a quick experiment to see if caching helps here"
+      },
+      {
+        "prompt": "Register an A/B comparison of these two prompts before we run it"
+      },
+      {
+        "prompt": "Our trial failed, how should we record what happened?"
+      }
+    ],
+    "negative": [
+      {
+        "prompt": "Check whether these performance numbers are reproducible",
+        "owner": "benchmark-readiness-review"
+      },
+      {
+        "prompt": "Find sources on how other projects solved this problem",
+        "owner": "research"
+      },
+      {
+        "prompt": "Write a failing test for this bug, then fix it",
+        "owner": "tdd"
+      }
+    ]
+  }
+}

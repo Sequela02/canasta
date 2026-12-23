@@ -129,6 +129,7 @@ In the order a task usually meets them.
 
 **Build**
 
+- [experiment-design](skills/workflow/experiment-design/SKILL.md): write what would change your mind before the run, and record the failures too.
 - [tdd](skills/workflow/tdd/SKILL.md): small test-first steps with tests you can trust.
 - [refactor](skills/workflow/refactor/SKILL.md): change structure, keep behavior.
 
@@ -148,7 +149,7 @@ In the order a task usually meets them.
 **Close and maintain**
 
 - [task-closeout](skills/workflow/task-closeout/SKILL.md): finish a task clean: no scratch left, nothing private, a handoff when needed.
-- [documentation-hygiene](skills/workflow/documentation-hygiene/SKILL.md): where docs go, and keeping them current.
+- [documentation-hygiene](skills/workflow/documentation-hygiene/SKILL.md): where docs go, when a decision deserves a record, and keeping them current.
 - [line-ending-drift](skills/workflow/line-ending-drift/SKILL.md): fix encoding, line-ending and Git drift.
 - [repository-hygiene](skills/workflow/repository-hygiene/SKILL.md): keep a repository clean: what it holds, its files, credentials, commits and CI.
 
