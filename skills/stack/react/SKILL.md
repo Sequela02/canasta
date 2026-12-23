@@ -1,5 +1,5 @@
 ---
-name: react-engineering
+name: react
 description: "Write React components: props and composition, state and effects, data fetching, re-renders, bundle size and measured performance; choose a web runtime or surface. Use when editing .tsx or .jsx components. Not for visual design or styling."
 paths: ["**/*.tsx", "**/*.jsx"]
 tags:
@@ -75,4 +75,4 @@ fix Rules of React violations it reports.
   React and Next.js by Vercel: `vercel-labs/agent-skills`, `react-best-practices`.
   Read only the rules for the topic you are working on.
 
-Related: `typescript-standards` for types, `tailwind-v4` for styling.
+Related: `typescript` for types, `tailwind-v4` for styling.

@@ -34,7 +34,7 @@ Most problems need two or three of these, not all, and in this order:
 | Build | Behavior changes, or structure changes without behavior | `tdd`, `refactor`, a stack skill for the language | UI, animation and library skills |
 | Verify | The change is done and needs evidence | `code-review-findings`, `security-scope-review`, `benchmark-readiness-review` | verification skills for the app |
 | Write | Someone else will read it | `technical-writing`, `writing-issues`, `writing-pr`, `upstream-contribution` | copy skills for interface text |
-| Close | The task is ending | `task-closeout`, `documentation-hygiene` | |
+| Close | The task is ending | `task-closeout`, `docs-and-decisions` | |
 
 Skip a stage when the problem doesn't need it: a small, clear fix goes straight
 to Build. When an installed skill fits better than the table, prefer it and

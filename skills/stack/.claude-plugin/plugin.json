@@ -9,13 +9,13 @@
   "license": "MIT",
   "skills": [
     "./astro",
-    "./bun-standards",
+    "./bun",
     "./postgres",
-    "./react-engineering",
-    "./rust-standards",
+    "./react",
+    "./rust",
     "./spring-boot",
     "./tailwind-v4",
-    "./typescript-standards",
-    "./vitest-testing"
+    "./typescript",
+    "./vitest"
   ]
 }

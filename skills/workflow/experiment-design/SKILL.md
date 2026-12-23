@@ -14,7 +14,7 @@ goes into the record first, and the first measurement comes after.
 ## 1. Write the record before the first run
 
 Create the file where the project keeps its experiments; ask
-`documentation-hygiene` when it has no place for them. Look at the code and the
+`docs-and-decisions` when it has no place for them. Look at the code and the
 measuring tool as much as you need, but don't measure either side yet, the
 baseline included.
 

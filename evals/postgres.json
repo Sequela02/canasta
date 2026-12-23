@@ -19,7 +19,7 @@
       },
       {
         "prompt": "Split this React component into smaller ones",
-        "owner": "react-engineering"
+        "owner": "react"
       }
     ]
   }

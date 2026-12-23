@@ -15,7 +15,7 @@
     "negative": [
       {
         "prompt": "Where should this doc go?",
-        "owner": "documentation-hygiene"
+        "owner": "docs-and-decisions"
       },
       {
         "prompt": "Clean up this function's code",

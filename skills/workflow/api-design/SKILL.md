@@ -16,7 +16,7 @@ consumers, and make every result say what was established, no more. A surface
 that reads well but promises more than it checked has failed.
 
 Idioms (unions, `readonly`, exports) come from the language's standards skill,
-such as `typescript-standards`. Module boundaries go to `architecture-review`,
+such as `typescript`. Module boundaries go to `architecture-review`,
 a command line over this API to `cli-design`, its docs to `technical-writing`.
 
 ## Design a surface

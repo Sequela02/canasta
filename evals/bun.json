@@ -1,5 +1,5 @@
 {
-  "skill_name": "bun-standards",
+  "skill_name": "bun",
   "trigger": {
     "positive": [
       {
@@ -15,11 +15,11 @@
     "negative": [
       {
         "prompt": "Add a Vitest test for this parser",
-        "owner": "vitest-testing"
+        "owner": "vitest"
       },
       {
         "prompt": "Tighten the tsconfig so strict null checks pass",
-        "owner": "typescript-standards"
+        "owner": "typescript"
       }
     ]
   }

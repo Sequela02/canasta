@@ -3,7 +3,7 @@
 For the docs of a library, SDK or CLI: README, quickstart, guides,
 reference, examples and the files agents read. The layers in `SKILL.md`
 still apply. API shape belongs to `api-design`, command-line shape to
-`cli-design`, and where each file lives to `documentation-hygiene`.
+`cli-design`, and where each file lives to `docs-and-decisions`.
 
 ## Two readers on every page
 

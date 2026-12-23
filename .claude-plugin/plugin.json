@@ -15,7 +15,7 @@
     "./skills/workflow/canasta-help",
     "./skills/workflow/cli-design",
     "./skills/workflow/code-review-findings",
-    "./skills/workflow/documentation-hygiene",
+    "./skills/workflow/docs-and-decisions",
     "./skills/workflow/domain-modeling",
     "./skills/workflow/experiment-design",
     "./skills/workflow/implementation-planning",

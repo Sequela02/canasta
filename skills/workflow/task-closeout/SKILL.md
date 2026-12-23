@@ -29,7 +29,7 @@ this task made; it is not a repository-wide cleanup.
    If something private is already published, flag it without repeating it in
    your reply; that skill says how to remove it.
 4. **Docs.** If the task touched documentation, run the close-out checks in
-   `documentation-hygiene`.
+   `docs-and-decisions`.
 5. **Report** the useful changes, each check you ran with its result, and what
    is still open. Name a check you skipped.
 6. **Repeated correction.** If the user corrected the same thing twice, find why
