@@ -1,4 +1,4 @@
-> Reference for `documentation-hygiene`, formerly the `repo-context-review` skill.
+> Reference for `docs-and-decisions`.
 
 # Repo Context Review
 

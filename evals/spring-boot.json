@@ -15,7 +15,7 @@
     "negative": [
       {
         "prompt": "Write the React form for the new order screen",
-        "owner": "react-engineering"
+        "owner": "react"
       },
       {
         "prompt": "Design the public functions of this TypeScript SDK",

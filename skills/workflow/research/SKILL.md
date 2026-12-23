@@ -68,7 +68,7 @@ a summary, and re-read the passages behind any claim the decision rests on.
 Lead with the answer, then the citations. For a decision, compare options on the
 same criteria and say what evidence would change the recommendation. Add the date
 searched and what you couldn't access. Keep it as long as the decision needs. Save
-it only when the user wants a record, and ask `documentation-hygiene` where.
+it only when the user wants a record, and ask `docs-and-decisions` where.
 
 Example:
 

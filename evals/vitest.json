@@ -1,5 +1,5 @@
 {
-  "skill_name": "vitest-testing",
+  "skill_name": "vitest",
   "trigger": {
     "positive": [
       {
@@ -19,7 +19,7 @@
       },
       {
         "prompt": "Upgrade TypeScript and fix the type errors",
-        "owner": "typescript-standards"
+        "owner": "typescript"
       }
     ]
   }

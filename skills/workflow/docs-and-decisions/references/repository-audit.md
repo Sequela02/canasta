@@ -1,4 +1,4 @@
-> Reference for `documentation-hygiene`.
+> Reference for `docs-and-decisions`.
 
 # Repository Audit
 

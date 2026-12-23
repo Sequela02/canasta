@@ -8,7 +8,7 @@ version numbers into this skill.
 
 - Package manager: Bun, unless the repository uses another.
 - TypeScript rules (module resolution, import specifiers, `tsconfig`) are in
-  `typescript-standards`. Bundled application code resolves through the bundler:
+  `typescript`. Bundled application code resolves through the bundler:
   `module: "preserve"`, extensionless relative imports.
 - Styling: current Tailwind with semantic tokens (`tailwind-v4`). Source-owned
   shadcn/ui components, with Base UI primitives where behavior matters. OKLCH for

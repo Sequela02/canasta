@@ -15,7 +15,7 @@
     "negative": [
       {
         "prompt": "Refactor this React hook to remove the duplicated state",
-        "owner": "react-engineering"
+        "owner": "react"
       },
       {
         "prompt": "Write a migration that adds an index to the orders table",

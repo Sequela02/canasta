@@ -1,5 +1,5 @@
 ---
-name: vitest-testing
+name: vitest
 description: "Write Vitest tests: choose the test layer, mock only real boundaries, isolate state, diagnose slow or flaky suites, projects, coverage and CI. Use when editing test files or a vitest config."
 paths: ["**/*.test.ts", "**/*.test.tsx", "**/*.spec.ts", "**/vitest.config.*", "**/vitest.workspace.*"]
 ---
@@ -64,7 +64,7 @@ by running the shuffled order again with several seeds.
 - Keep the typecheck (`tsc --noEmit`) a separate step.
 - Runner compatibility is not runtime proof: test Bun, workerd or browser
   behavior in that runtime. With Bun, `bun run test` runs the Vitest script and
-  `bun test` runs Bun's own runner; see `bun-standards`.
+  `bun test` runs Bun's own runner; see `bun`.
 
 ## Slow suites
 

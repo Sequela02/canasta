@@ -1,5 +1,5 @@
 {
-  "skill_name": "typescript-standards",
+  "skill_name": "typescript",
   "trigger": {
     "positive": [
       {
@@ -15,7 +15,7 @@
     "negative": [
       {
         "prompt": "Write a Vitest test that mocks the HTTP client",
-        "owner": "vitest-testing"
+        "owner": "vitest"
       },
       {
         "prompt": "Design the exported functions of this SDK",

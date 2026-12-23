@@ -129,6 +129,7 @@ In the order a task usually meets them.
 
 **Build**
 
+- [experiment-design](skills/workflow/experiment-design/SKILL.md): write what would change your mind before the run, and record the failures too.
 - [tdd](skills/workflow/tdd/SKILL.md): small test-first steps with tests you can trust.
 - [refactor](skills/workflow/refactor/SKILL.md): change structure, keep behavior.
 
@@ -148,7 +149,7 @@ In the order a task usually meets them.
 **Close and maintain**
 
 - [task-closeout](skills/workflow/task-closeout/SKILL.md): finish a task clean: no scratch left, nothing private, a handoff when needed.
-- [documentation-hygiene](skills/workflow/documentation-hygiene/SKILL.md): where docs go, and keeping them current.
+- [docs-and-decisions](skills/workflow/docs-and-decisions/SKILL.md): where docs go, when a decision deserves a record, and keeping them current.
 - [line-ending-drift](skills/workflow/line-ending-drift/SKILL.md): fix encoding, line-ending and Git drift.
 - [repository-hygiene](skills/workflow/repository-hygiene/SKILL.md): keep a repository clean: what it holds, its files, credentials, commits and CI.
 
@@ -160,14 +161,14 @@ In the order a task usually meets them.
 ### Stack (optional)
 
 - [astro](skills/stack/astro/SKILL.md): pages, content, rendering and islands.
-- [bun-standards](skills/stack/bun-standards/SKILL.md): runtime, packages and toolchain.
+- [bun](skills/stack/bun/SKILL.md): runtime, packages and toolchain.
 - [postgres](skills/stack/postgres/SKILL.md): schemas, queries, locks and operations.
-- [react-engineering](skills/stack/react-engineering/SKILL.md): composition, rendering and measured performance.
-- [rust-standards](skills/stack/rust-standards/SKILL.md): Rust 2024, determinism, errors and crates.
+- [react](skills/stack/react/SKILL.md): composition, rendering and measured performance.
+- [rust](skills/stack/rust/SKILL.md): Rust 2024, determinism, errors and crates.
 - [spring-boot](skills/stack/spring-boot/SKILL.md): Java backend boundaries, persistence and operations.
 - [tailwind-v4](skills/stack/tailwind-v4/SKILL.md): CSS-first tokens, utilities and responsive styles.
-- [typescript-standards](skills/stack/typescript-standards/SKILL.md): type modeling, narrowing, imports and strict checks.
-- [vitest-testing](skills/stack/vitest-testing/SKILL.md): suite behavior, isolation and test speed.
+- [typescript](skills/stack/typescript/SKILL.md): type modeling, narrowing, imports and strict checks.
+- [vitest](skills/stack/vitest/SKILL.md): suite behavior, isolation and test speed.
 
 ## Skills I use alongside these
 
@@ -196,7 +197,7 @@ I install them from their sources, unmodified unless noted:
 Matt Pocock keeps its own MIT notice in the [tdd folder](skills/workflow/tdd/NOTICE).
 technical-writing adapts Lauren Tan's from pstack, and keeps its MIT license in
 [its folder](skills/workflow/technical-writing/LICENSE.txt).
-typescript-standards builds on her typescript-best-practices from pstack, and
-keeps its MIT license in [its folder](skills/stack/typescript-standards/LICENSE.txt).
+typescript builds on her typescript-best-practices from pstack, and
+keeps its MIT license in [its folder](skills/stack/typescript/LICENSE.txt).
 architecture-scan adapts Matt Pocock's improve-codebase-architecture, and keeps
 its MIT license in [its folder](skills/workflow/architecture-scan/LICENSE.txt).

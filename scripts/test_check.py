@@ -51,12 +51,12 @@ class AgentInventoryTests(unittest.TestCase):
         self.assertIn(f"Adapted skill without a NOTICE or LICENSE.txt: {expected}", check(self.root))
 
     def test_unquoted_description_with_colon(self):
-        path = self.root / "skills/stack/typescript-standards/SKILL.md"
+        path = self.root / "skills/stack/typescript/SKILL.md"
         text = path.read_text(encoding="utf-8")
         start = text.index("description: ")
         end = text.index("\n", start)
         path.write_text(text[:start] + "description: TypeScript judgment: types" + text[end:], encoding="utf-8")
-        expected = Path("skills/stack/typescript-standards/SKILL.md")
+        expected = Path("skills/stack/typescript/SKILL.md")
         self.assertIn(f"Unquoted description breaks YAML: {expected}", check(self.root))
 
     def test_readme_inventory(self):

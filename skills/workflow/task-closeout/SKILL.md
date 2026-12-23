@@ -23,14 +23,13 @@ this task made; it is not a repository-wide cleanup.
    scratch files and generated media you made and no longer need. Leave
    files of unknown origin alone and ask whose they are. Run no broad `clean`
    or `reset` to make the tree look tidy.
-3. **Check what goes public.** Read the additions for personal paths,
-   credentials, session context, private project or client names and internal
-   infrastructure (hosts, accounts, secret-store names, private repositories),
-   and for "done" claims no check supports. Editing published text doesn't
-   unpublish it, and a removed secret stays in history: flag it for a security
-   response without repeating the secret in your reply.
+3. **Check what goes public.** Read the additions for anything
+   `repository-hygiene` leaves out of a repository, such as credentials,
+   personal paths and private names, and for "done" claims no check supports.
+   If something private is already published, flag it without repeating it in
+   your reply; that skill says how to remove it.
 4. **Docs.** If the task touched documentation, run the close-out checks in
-   `documentation-hygiene`.
+   `docs-and-decisions`.
 5. **Report** the useful changes, each check you ran with its result, and what
    is still open. Name a check you skipped.
 6. **Repeated correction.** If the user corrected the same thing twice, find why

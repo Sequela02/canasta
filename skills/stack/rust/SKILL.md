@@ -1,5 +1,5 @@
 ---
-name: rust-standards
+name: rust
 description: "Write Rust: error handling, borrowing vs cloning, module and crate layout, clippy, tests, deterministic output and NAPI bindings to Node. Use when editing .rs files or Cargo.toml."
 paths: ["**/*.rs", "**/Cargo.toml"]
 metadata:

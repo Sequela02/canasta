@@ -15,7 +15,7 @@
     "negative": [
       {
         "prompt": "Where should this doc live in the repo?",
-        "owner": "documentation-hygiene"
+        "owner": "docs-and-decisions"
       },
       {
         "prompt": "Write the pull request description for this branch",

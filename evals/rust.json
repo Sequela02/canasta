@@ -1,5 +1,5 @@
 {
-  "skill_name": "rust-standards",
+  "skill_name": "rust",
   "trigger": {
     "positive": [
       {
@@ -15,7 +15,7 @@
     "negative": [
       {
         "prompt": "Add a Bun script that runs the tests",
-        "owner": "bun-standards"
+        "owner": "bun"
       },
       {
         "prompt": "Write a migration for the users table",

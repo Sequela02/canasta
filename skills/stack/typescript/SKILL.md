@@ -1,5 +1,5 @@
 ---
-name: typescript-standards
+name: typescript
 description: "Choose a TypeScript type or interface, narrow without casts, parse boundary input and rule out illegal states. Use for module imports and exports, .ts and .tsx files and tsconfig."
 paths: ["**/*.ts", "**/*.tsx", "**/tsconfig*.json"]
 license: Complete terms in LICENSE.txt

@@ -46,4 +46,4 @@ Find the cause of the drift before you touch a file or a setting. A long list in
    refresh it; don't rewrite files to quiet it. Report any gap you can't explain.
 
 This skill doesn't pick a repository's language, layout or release policy, or
-change global Git settings. For where documents belong use `documentation-hygiene`.
+change global Git settings. For where documents belong use `docs-and-decisions`.

@@ -1,5 +1,5 @@
 ---
-name: bun-standards
+name: bun
 description: "Use Bun for installs, lockfiles, workspaces, scripts, bundling, tests and CI: pin the version, install reproducibly, decide Bun-only vs Node-compatible code. Use when a repository has bun.lock, bunfig.toml or Bun APIs, or when Bun CI or install steps fail."
 paths: ["**/bun.lock", "**/bunfig.toml"]
 ---
@@ -11,7 +11,7 @@ roles the repository uses before you touch anything, and keep to them.
 
 Check current behavior in the docs for the Bun version the repository pins
 (`bun.com/docs`, which also serves `llms.txt` for agents). Typing, modules and
-`tsconfig` belong to `typescript-standards`; Vitest belongs to `vitest-testing`.
+`tsconfig` belong to `typescript`; Vitest belongs to `vitest`.
 
 ## Procedure
 
